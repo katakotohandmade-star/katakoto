@@ -1,0 +1,520 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>かたこと 新ショップ</title>
+<meta name="description" content="フェルトのお守り型紙ショップ「かたこと」の新しいショップのご案内。ダウンロード型紙の先行販売、無料の背番号チャーム型紙、オープン記念クーポンのお知らせ。">
+<meta property="og:title" content="かたこと NEW SHOP｜フェルトのお守り型紙">
+<meta property="og:description" content="大切なあの人に、作ってあげたい。その想いをカタチに。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/hero.jpg">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@500&family=Klee+One:wght@600&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<!--
+  ★写真の差し替え方
+  写真はすべて img フォルダに入っています。同じファイル名で新しい写真に置きかえると、LPの写真が変わります。
+  img/hero.jpg ……… ファーストビュー（縫っている手元・横長 4:3）
+  img/present-initial.jpg … FREE イニシャルのお守り（横長 7:5・参考画像）
+  img/mood.jpg ……… 「大切な人を想いながらつくる」の写真（横長 4:3）
+  img/works-1〜5.jpg … 作品紹介（1・2は横長、3〜5は正方形）
+  img/profile.jpg …… 作家アイコン（正方形）
+-->
+<style>
+/* Layout: a soft ivory "paper" page. Each section opens with a small mint ribbon or bow, photos fade into the ground, text is centered; one mint pill button stays docked at the bottom */
+:root{
+  color-scheme:light;
+  --bg:#F8F3E9;        /* 生成り */
+  --bg-2:#FFFDF8;      /* アイボリー */
+  --mint:#5FA88E;      /* ボタン・アクセント */
+  --mint-mid:#9CCBB3;  /* リボン・装飾 */
+  --mint-soft:#E3F1E9; /* クーポン地 */
+  --ink:#4A3A33;       /* ダークブラウン */
+  --muted:#7C6B60;
+  --stitch:#C9B9A2;
+  --todo:#B9782E;
+  --font-title:"Kiwi Maru","Hiragino Mincho ProN",serif;
+  --font-hand:"Klee One","Hiragino Maru Gothic ProN",serif;
+  --font-body:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;
+}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.9;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+.in{max-width:480px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;font-weight:500;text-wrap:balance}
+p{margin:0}
+a{color:var(--mint)}
+img{display:block}
+section{padding-block:56px}
+section.ivory{background:var(--bg-2)}
+.stack{display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.26em;color:var(--mint);font-weight:700}
+.h2{font-family:var(--font-title);font-size:25px;line-height:1.6;letter-spacing:.04em}
+.text{font-size:15px;line-height:2}
+.muted{color:var(--muted)}
+
+/* small mint ribbon */
+.ribbon{display:inline-block;white-space:nowrap;background:var(--mint-mid);color:#fff;font-weight:700;font-size:12px;letter-spacing:.14em;padding:4px 22px;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 50%,100% 100%,0 100%,10px 50%)}
+/* bow divider */
+.bow{display:flex;align-items:center;justify-content:center;gap:10px;width:70%;max-width:280px;color:var(--mint-mid)}
+.bow::before,.bow::after{content:"";flex:1;border-top:1px dashed var(--mint-mid)}
+.bow svg{width:26px;height:16px;flex:none}
+/* section seam */
+.seam{display:block;width:100%;height:14px;color:var(--stitch)}
+.seam.iv{background:var(--bg-2)}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;padding-block:14px 6px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand svg{width:38px;height:42px;flex:none}
+.brand span{font-family:var(--font-title);font-size:14px;line-height:1.35;text-align:left;white-space:nowrap}
+.brand small{display:block;font-family:var(--font-body);font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--mint)}
+.menu-btn{width:44px;height:44px;border:0;background:none;display:grid;place-items:center;cursor:pointer;color:var(--ink);border-radius:10px}
+.menu-btn:focus-visible{outline:2px solid var(--mint)}
+.menu-btn svg{width:26px;height:26px}
+.menu{background:var(--bg-2);border-radius:16px;margin-top:6px;padding:8px 18px}
+.menu a{display:block;padding:10px 0;text-decoration:none;color:var(--ink);font-weight:700;font-size:15px}
+.menu a + a{border-top:1px dashed var(--stitch)}
+.top-line{border-top:1px dashed var(--stitch);margin-top:6px}
+
+/* hero */
+.hero{padding-bottom:8px}
+.hero-head{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding-top:26px;position:relative}
+.hero h1{font-family:var(--font-title);font-size:33px;color:#3F302A;line-height:1.45;letter-spacing:.03em}
+.hero .copy{font-family:var(--font-hand);font-size:21px;line-height:1.6;position:relative;padding-inline:22px}
+.hero .copy::before{content:"";position:absolute;left:0;top:.35em;width:14px;height:14px;background:
+  linear-gradient(55deg,transparent 46%,var(--mint-mid) 46% 56%,transparent 56%) 0 0/14px 14px no-repeat}
+.flower{position:absolute;right:4px;top:30px;width:34px;height:34px}
+.hero-photo{width:100%;max-width:560px;margin:14px auto 0;aspect-ratio:7/5;object-fit:cover;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 84%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 84%,transparent 100%)}
+.hero-foot{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;padding-top:6px}
+.hero-foot .text{font-size:14px;line-height:2}
+.open{font-family:var(--font-title);font-size:16px;letter-spacing:.06em}
+.open::before{content:"＼　";color:var(--stitch)}
+.open::after{content:"　／";color:var(--stitch)}
+
+/* hero photo smaller + works slider */
+.hero-photo{width:calc(min(560px,100%) - 2*max(20px,env(safe-area-inset-left,0px)));max-width:none;margin-top:10px;border-radius:0 0 18px 18px;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 22%);mask-image:linear-gradient(to bottom,transparent 0,#000 22%)}
+.hero .copy{padding-inline:0}
+.hero .copy::before{content:none}
+.slider{position:relative;max-width:560px;margin:22px auto 0;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px;outline-offset:3px}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{outline:2px solid var(--mint)}
+.track img{flex:0 0 100%;width:100%;min-width:0;aspect-ratio:47/20;object-fit:cover;scroll-snap-align:center}
+.track img.sq{object-position:50% 100%}
+.dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:2px}
+.dots button{width:26px;height:26px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer}
+.dots button::before{content:"";width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.55);box-shadow:0 0 0 1px rgba(74,58,51,.25)}
+.dots button[aria-current="true"]::before{background:#fff}
+.dots button:focus-visible{outline:2px solid var(--mint);border-radius:50%}
+
+/* presents */
+.present{display:flex;flex-direction:column;align-items:center;gap:14px;width:100%}
+.present h3{font-family:var(--font-title);font-size:23px;line-height:1.6}
+.single{width:100%;aspect-ratio:7/5;object-fit:cover;border-radius:20px}
+.lot{margin:0;width:100%;max-width:340px;border-top:1px dashed var(--stitch);text-align:left}
+.lot div{display:grid;grid-template-columns:5.5em 1fr;gap:8px;padding:10px 4px;border-bottom:1px dashed var(--stitch)}
+.lot dt{font-size:12px;font-weight:700;color:var(--mint);padding-top:2px}
+.lot dd{margin:0;font-size:15px;line-height:1.6}
+.lot dd span{font-size:12px;color:var(--muted)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.pair img,.ph{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:18px}
+.ph{box-sizing:border-box;display:grid;place-items:center;padding:10px;border:1px dashed var(--todo);color:var(--todo);font-size:12px;line-height:1.7;background:var(--bg)}
+.coupon{position:relative;box-sizing:border-box;width:68%;min-width:236px;max-width:300px;background:var(--mint-soft);border-radius:14px;padding:14px 18px;display:flex;flex-direction:column;gap:2px}
+.coupon::before{content:"";position:absolute;inset:7px;border:1px dashed var(--mint);border-radius:9px;pointer-events:none}
+.coupon::after{content:"";position:absolute;left:-11px;right:-11px;top:50%;height:22px;margin-top:-11px;background:radial-gradient(circle at 11px 11px,var(--bg-2) 10px,transparent 11px) left/22px 22px no-repeat,radial-gradient(circle at 11px 11px,var(--bg-2) 10px,transparent 11px) right/22px 22px no-repeat}
+.coupon .k{font-size:11px;letter-spacing:.24em;color:var(--mint);font-weight:700}
+.coupon .v{font-family:var(--font-title);font-size:26px;line-height:1.4}
+.coupon .t{font-size:12px;color:var(--muted);line-height:1.6}
+.mood{width:100%;margin:8px 0 0;display:flex;flex-direction:column;align-items:center;gap:14px}
+.mood img{width:100%;aspect-ratio:9/10;object-fit:cover;border-radius:20px}
+.mood figcaption{font-family:var(--font-title);font-size:19px;line-height:1.7}
+
+/* aims */
+.aims{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+.aim{display:flex;flex-direction:column;align-items:center;gap:6px;padding:2px 6px;min-width:0}
+.aim + .aim{border-left:1px dashed var(--stitch)}
+.aim svg{width:36px;height:36px;color:var(--mint)}
+.aim b{font-size:13px;line-height:1.5;word-break:keep-all}
+.aim span{font-size:12px;color:var(--muted);line-height:1.6}
+
+/* works */
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px}
+.gallery .wide{grid-column:1/-1;aspect-ratio:3/2}
+.gallery .full{grid-column:1/-1;aspect-ratio:3/2}
+.easy{list-style:none;margin:0;padding:0;display:grid;gap:4px;text-align:left}
+.easy li{display:grid;grid-template-columns:18px 1fr;gap:8px;font-size:15px}
+.easy li::before{content:"";box-sizing:border-box;width:10px;height:10px;margin-top:11px;margin-left:4px;border:1px dotted var(--mint);border-radius:50%}
+.reviews{display:grid;gap:14px;width:100%;text-align:left}
+.review{border-top:1px dashed var(--stitch);padding-top:14px;display:flex;flex-direction:column;gap:2px;font-size:15px}
+.review p::before{content:"“";font-family:var(--font-title);font-size:30px;line-height:0;vertical-align:-10px;color:var(--mint-mid);margin-right:2px}
+.review .who{font-size:12px;color:var(--muted);text-align:right}
+
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:20px;width:100%;text-align:left}
+.step{display:grid;grid-template-columns:60px 1fr;gap:14px;align-items:center}
+.step .ic{width:60px;height:60px;border-radius:50%;background:var(--bg-2);display:grid;place-items:center;border:1px dashed var(--stitch)}
+.step .ic svg{width:28px;height:28px;color:var(--mint)}
+.step .no{font-size:11px;letter-spacing:.2em;font-weight:700;color:var(--mint)}
+.step b{display:block;font-family:var(--font-title);font-weight:500;font-size:17px;line-height:1.5}
+.step span{font-size:13px;color:var(--muted)}
+
+/* faq */
+.faq{border-top:1px solid var(--stitch);width:100%;text-align:left}
+.faq details{border-bottom:1px solid var(--stitch);padding-block:15px}
+.faq summary{font-weight:700;font-size:15px;cursor:pointer;list-style:none;display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:baseline}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";font-family:var(--font-title);color:var(--mint)}
+.faq summary::after{content:"＋";color:var(--mint)}
+.faq details[open] summary::after{content:"－"}
+.faq summary:focus-visible{outline:2px solid var(--mint);outline-offset:4px;border-radius:4px}
+.faq p{margin-top:8px;font-size:14px;color:var(--muted);padding-left:22px}
+
+/* message */
+.profile{width:100px;height:100px;border-radius:50%;object-fit:cover;outline:1px dashed var(--stitch);outline-offset:5px}
+.sign .catch{display:block;font-family:var(--font-hand);color:var(--mint);font-size:15px}
+.sign .name{display:block;font-weight:700;font-size:15px}
+.foot{text-align:center;font-size:12px;color:var(--muted);display:grid;gap:2px;padding-block:28px 36px}
+
+/* docked button */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(248,243,233,.94);border-top:1px dashed var(--stitch);padding-top:8px;padding-bottom:calc(6px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;align-items:center;gap:1px}
+.btn{position:relative;box-sizing:border-box;display:flex;align-items:center;gap:10px;width:100%;max-width:330px;min-height:48px;padding:0 16px 0 8px;border-radius:999px;background:var(--mint);color:#fff;font-weight:700;font-size:15px;letter-spacing:.03em;text-decoration:none;box-shadow:0 3px 0 #4C8C75}
+.btn::after{content:"";position:absolute;inset:4px;border:1px dashed rgba(255,255,255,.55);border-radius:999px;pointer-events:none}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.btn .lineico{width:34px;height:34px;border-radius:50%;background:#fff;color:var(--mint);display:grid;place-items:center;font-size:9px;font-weight:700;flex:none;letter-spacing:0}
+.btn .label{flex:1;text-align:center}
+.btn .arr{font-size:18px}
+.dock .note{font-size:10px;color:var(--muted);line-height:1.5}
+.code{font-family:var(--font-body)!important;font-weight:700;letter-spacing:.16em;color:var(--ink);user-select:all}
+.copy-btn{font:inherit;font-size:13px;font-weight:700;color:var(--mint);background:var(--bg-2);border:1px dashed var(--mint);border-radius:999px;padding:6px 18px;cursor:pointer}
+.copy-btn:focus-visible,.sub-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.sub-btn{display:inline-block;font-size:14px;font-weight:700;color:var(--mint);text-decoration:none;border:1px solid var(--mint);border-radius:999px;padding:8px 22px;background:var(--bg-2)}
+
+/* story: 想い・変わらないこと */
+.story-h{font-family:var(--font-title);font-size:20px;line-height:1.6;letter-spacing:.03em}
+.origin{width:100%;margin:0;display:flex;flex-direction:column;gap:14px}
+.origin img{width:100%;aspect-ratio:836/493;object-fit:cover;border-radius:20px}
+.voices{display:grid;gap:10px;width:100%}
+.voice{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;text-align:left;background:var(--bg-2);border-radius:16px;padding:14px 16px}
+.voice.b{background:#F8EBDD}
+.voice .num{font-family:var(--font-title);font-size:34px;line-height:1;color:var(--ink);text-align:center}
+.voice .num small{font-size:16px}
+.voice .q{display:block;font-size:11px;color:var(--muted);line-height:1.6}
+.voice b{display:block;font-size:16px;line-height:1.5}
+.place{list-style:none;margin:0;padding:0;display:grid;gap:12px;width:100%;text-align:left;counter-reset:p}
+.place li{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;font-size:15px;line-height:1.7;counter-increment:p}
+.place li::before{content:counter(p);width:40px;height:40px;border-radius:50%;background:#F1E3CF;display:grid;place-items:center;font-family:var(--font-title);font-size:18px}
+.keep{display:grid;gap:12px;width:100%}
+.box{border:1px solid var(--stitch);border-radius:18px;padding:16px 14px;display:flex;flex-direction:column;gap:10px}
+.box.plus{background:var(--mint-soft);border-color:var(--mint-mid)}
+.box h4{margin:0;font-family:var(--font-title);font-weight:500;font-size:18px}
+.box ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;text-align:left}
+.box li{display:grid;grid-template-columns:18px 1fr;gap:6px;font-size:14px;line-height:1.7}
+.box li::before{content:"";box-sizing:border-box;width:10px;height:10px;margin-top:8px;margin-left:4px;border:1px solid var(--mint);border-radius:50%}
+.promise{font-family:var(--font-hand);font-size:18px;line-height:1.9;color:var(--ink)}
+/* 画像は角丸なし */
+.hero-photo,.track,.track img,.single,.pair img,.ph,.mood img,.gallery img,.origin img{border-radius:0!important}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="seam" viewBox="0 0 400 20" preserveAspectRatio="none"><path d="M0 10 Q25 6 50 10 T100 10 T150 10 T200 10 T250 10 T300 10 T350 10 T400 10" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></symbol>
+    <symbol id="bow" viewBox="0 0 26 16"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M13 8C10 3 4 2 3 5s4 5 10 3c6 2 11 0 10-3s-7-2-10 3Z"/><path d="M12 8l-4 7M14 8l4 7"/></g></symbol>
+  </defs>
+</svg>
+
+<header class="in">
+  <div class="top">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 38 42" aria-hidden="true"><path d="M7 12h24l3 26a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3Z" fill="#B7D8C6"/><path d="M8 15h22l2.6 22.6" fill="none" stroke="#fff" stroke-width="1" stroke-dasharray="2 2"/><path d="M13 12V9a6 6 0 0 1 12 0v3" fill="none" stroke="#9CCBB3" stroke-width="2"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M19 22c-2-3-6-3-6-1s3 3 6 1c3 2 6 1 6-1s-4-2-6 1Z"/><path d="M18 22l-2 4M20 22l2 4"/></g></svg>
+      <span><small>かたこと</small>フェルトお守り型紙ショップ</span>
+    </a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="メニュー">
+      <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"/></svg>
+    </button>
+  </div>
+  <nav class="menu" id="menu" hidden>
+    <a href="#newshop">新しいショップと想い</a>
+    <a href="#present">オープン記念</a>
+    <a href="#works">作品紹介</a>
+    <a href="#howto">お買い物の流れ</a>
+    <a href="#faq">よくある質問</a>
+  </nav>
+  <div class="top-line" aria-hidden="true"></div>
+</header>
+
+<!-- ファーストビュー -->
+<section class="hero" style="padding-top:0">
+  <div class="in hero-head">
+    <svg class="flower" viewBox="0 0 34 34" aria-hidden="true"><defs><path id="sakura-p" d="M17 16.3C14.7 14.9 12.6 11.5 12.6 7.7C12.6 4.7 13.7 3.1 14.8 2.8L15.7 4.8L17.4 3.8L18.1 2.2C20.2 2.6 21.4 4.7 21.4 7.7C21.4 11.5 19.3 14.9 17 16.3Z"/><g id="sakura"><use href="#sakura-p"/><use href="#sakura-p" transform="rotate(72 17 17)"/><use href="#sakura-p" transform="rotate(144 17 17)"/><use href="#sakura-p" transform="rotate(216 17 17)"/><use href="#sakura-p" transform="rotate(288 17 17)"/></g></defs><g transform="rotate(-14 17 17)"><use href="#sakura" fill="#86BBA2" transform="translate(.7 .8)"/><use href="#sakura" fill="#B7D8C6"/></g></svg>
+    <h1>フェルトでつくる<br>お守り型紙ショップ</h1>
+    <p class="copy">大切なあの人に、作ってあげたい<br>その想いをカタチに</p>
+  </div>
+  <img class="hero-photo" src="img/hero.jpg" alt="手のひらにのせた、青いメガホンと「win」のフェルトのお守り">
+  <div class="slider" aria-roledescription="carousel" aria-label="作品のスライド">
+    <div class="track" id="track" tabindex="0">
+      <img src="img/cover-1.jpg" alt="色とりどりのフェルトのアルファベットと、kata_kotoの文字">
+      <img src="img/cover-2.jpg" alt="赤い手芸はさみと刺しゅう糸、ベージュのフェルト" loading="lazy">
+      <img src="img/cover-3.jpg" alt="winのゼリー飲料風、黄色いメガホン、Canノート風のお守り" loading="lazy">
+      <img src="img/cover-4.jpg" alt="Lの文字を入れた青い野球帽子のお守り" loading="lazy">
+      <img src="img/cover-5.jpg" alt="オレンジ色と茶色の野球グローブのお守り" loading="lazy">
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+  <div class="in hero-foot">
+    <p class="text">手づくりの時間そのものが、<br>楽しくて特別なひととき。<br>大切な人を想いながらつくる<br>心のこもったお守りづくりを<br>やさしくお手伝いします。</p>
+    <div class="bow" aria-hidden="true"><svg><use href="#bow"/></svg></div>
+    <p class="open">12月26日(土) 20:00 ダウンロード型紙 先行販売</p>
+    <p class="text muted" style="font-size:13px;margin-top:-8px">2027年1月3日(日)から 全商品が新ショップへ</p>
+  </div>
+</section>
+
+<svg class="seam iv" aria-hidden="true"><use href="#seam"/></svg>
+
+<!-- 新ショップへの想い -->
+<section id="newshop">
+  <div class="in stack">
+    <span class="ribbon">NEW SHOP</span>
+    <h2 class="h2">新しい楽しみと、<br>変わらない想い</h2>
+    <p class="text">2027年1月、型紙ショップを<br>STORESへお引越しします。</p>
+    <p class="text muted" style="font-size:14px">お手数をおかけすることも<br>あるかと思います。<br>だからこそ、今回のお引越しを<br>皆さんにも楽しみにしていただける<br>機会にしたくて。<br>新しい楽しみを少しずつ準備してきました。</p>
+
+    <div class="bow" aria-hidden="true"><svg><use href="#bow"/></svg></div>
+
+    <h3 class="story-h">お守りづくりの原点</h3>
+    <figure class="origin">
+      <img src="img/origin.jpg" alt="本物の野球グローブの前で、手に持ったオレンジ色のフェルトのグローブのお守り" loading="lazy">
+    </figure>
+    <p class="text">私のお守りづくりの原点は<br>息子の部活の応援でした。</p>
+    <p class="text">頑張る姿を見て、何かしてあげたい。<br>贈りたい人がいるからこそ、<br>出会える手作りの楽しさが<br>あることを知りました。</p>
+    <p class="text">手芸がちょっと苦手でも、<br>大切な誰かのために作ってみたい。<br>作る楽しさ、完成した時の達成感、<br>そして贈った時の喜び。</p>
+    <p class="text">私の型紙が、そんな楽しさに<br>出会うきっかけになれたら<br>うれしいです。</p>
+
+    <div class="bow" aria-hidden="true"><svg><use href="#bow"/></svg></div>
+
+    <h3 class="story-h">皆さまからのお声</h3>
+    <p class="text muted" style="font-size:13px;margin-top:-10px">アンケートで、こんなお声が寄せられました。</p>
+    <div class="voices">
+      <div class="voice"><span class="num">71<small>%</small></span><div><span class="q">「作り方について」の質問に対して</span><b>ダウンロード型紙を希望</b></div></div>
+      <div class="voice b"><span class="num">41<small>%</small></span><div><span class="q">「作品づくりへのハードル」についての質問に対して</span><b>気になるけれど、不安</b></div></div>
+    </div>
+    <p class="text">型紙を使ってみたいと<br>思ってくださった方へ。<br><b>楽しく作れる場所</b>を整えたくて。</p>
+    <ol class="place">
+      <li>作りたいと思った時に、型紙を手にできること。</li>
+      <li>また作りたくなった時に、繰り返し印刷できること。</li>
+      <li>初めての方にも、安心して使っていただけること。</li>
+    </ol>
+
+    <div class="bow" aria-hidden="true"><svg><use href="#bow"/></svg></div>
+
+    <h3 class="story-h">これまで通り、<br>もっと使いやすく</h3>
+    <div class="keep">
+      <div class="box">
+        <h4>変わらないこと</h4>
+        <ul>
+          <li>型紙＆作り方の郵送販売</li>
+          <li>月に一度のフェルト材料キット販売会（Instagramでお知らせします）</li>
+        </ul>
+      </div>
+      <div class="box plus">
+        <h4>もっと、便利になること</h4>
+        <ul>
+          <li>ダウンロード型紙は、会員登録なしでも購入できます</li>
+          <li>お支払い方法の選択肢が広がります</li>
+          <li>購入後すぐに届いて、保存すれば何度でも印刷できます</li>
+        </ul>
+      </div>
+    </div>
+    <p class="text" style="font-size:14px"><b>まずはダウンロード型紙から<br>先にお引越しします。</b><br><span class="muted">紙の型紙やキットも、1月3日から<br>新しいショップでご購入いただけます。</span></p>
+
+    <div class="bow" aria-hidden="true"><svg><use href="#bow"/></svg></div>
+
+    <p class="promise">ショップは変わっても、<br>大切にしたい「想い」は変わりません。<br>大切なあの人に、作ってあげたい。<br>そう思った瞬間を大切に。</p>
+  </div>
+</section>
+
+<svg class="seam iv" aria-hidden="true"><use href="#seam"/></svg>
+
+<!-- オープン記念 -->
+<section class="ivory" id="present">
+  <div class="in stack">
+    <p class="eyebrow">OPEN 記念</p>
+    <h2 class="h2">新ショップのオープンに<br>ご用意したもの</h2>
+
+    <div class="present">
+      <span class="ribbon">FREE</span>
+      <h3>背番号チャームの型紙で<br>無料でお試し</h3>
+      <p class="text">ダウンロード型紙がはじめての方も、<br>ご購入の前に、ダウンロードから<br>印刷までお試しいただけます。</p>
+      <img class="single" src="img/present-number.jpg" alt="手のひらにのせた、水色と紺のフェルトで作った背番号チャーム「10」">
+      <p class="muted" style="font-size:11px;margin-top:-8px">※写真は「10」で作った例です</p>
+      <p class="text" style="font-size:14px"><b>背番号チャーム 0〜10</b>（11種類）の<b>型紙のみ</b>です。</p>
+      <p class="caption muted" style="font-size:13px">ユニフォームやお守りに。<br>大切な背番号を添えて</p>
+      <a class="sub-btn js-free" href="https://katakoto.stores.jp/items/6b2f5471d6e76b5fe994cba6" target="_blank" rel="noopener">無料の「背番号チャーム」型紙をダウンロード ›</a>
+    </div>
+
+    <div class="bow" aria-hidden="true"><svg><use href="#bow"/></svg></div>
+
+    <div class="present">
+      <span class="ribbon">COUPON</span>
+      <h3>いつもありがとうの<br>気持ちを込めて。</h3>
+      <p class="text muted" style="font-size:14px">これからも手づくりを楽しんでいただけるよう<br>新ショップで使えるクーポンをご用意しました。</p>
+      <div class="coupon">
+        <span class="k">COUPON CODE</span>
+        <span class="v code" id="code">omamori100</span>
+        <span class="t">100円引き・お一人さま1回まで<br>12月26日(土)20時〜2027年3月31日</span>
+      </div>
+      <button class="copy-btn" id="copy-btn" type="button">コードをコピー</button>
+      <p class="muted" style="font-size:12px">ご購入画面の「クーポン」の欄に入力してください<br>※「かたこと」の新しいショップ（katakoto.stores.jp）でのみお使いいただけます</p>
+    </div>
+
+    <figure class="mood">
+      <figcaption>大切な人を想いながらつくる<br>手づくりのお守り。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<svg class="seam iv" aria-hidden="true"><use href="#seam"/></svg>
+
+<!-- 新ショップ（ご案内） -->
+<section id="shopguide">
+  <div class="in stack">
+    <span class="ribbon">NEW SHOP</span>
+    <h2 class="h2">もっと手づくりを<br>楽しんでいただくために。</h2>
+    <p class="text">お守りを作りたいと思った<br>その瞬間から、始められるように。</p>
+    <p class="text">大切な人への想いをカタチにする<br>お手伝いができるように、<br>新しいショップの準備を進めています。</p>
+    <div class="aims">
+      <div class="aim">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h5l4 18h17l4-12H12"/><circle cx="16" cy="32" r="2.5"/><circle cx="29" cy="32" r="2.5"/></svg>
+        <b>スムーズな<br>お買い物</b>
+        <span>会員登録なしでも買えます</span>
+      </div>
+      <div class="aim">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6v18"/><path d="M12 17l8 8 8-8"/><path d="M7 28v5h26v-5"/></svg>
+        <b>ダウンロード<br>型紙を身近に</b>
+        <span>購入後すぐ届いて、何度でも印刷</span>
+      </div>
+      <div class="aim">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11c-4-3-9-3-14-2v21c5-1 10-1 14 2 4-3 9-3 14-2V9c-5-1-10-1-14 2Z"/><path d="M20 11v21"/></svg>
+        <b>作り方・印刷の<br>ご案内</b>
+        <span>スマホ保存からコンビニ印刷まで</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="seam iv" aria-hidden="true"><use href="#seam"/></svg>
+
+<!-- 作品紹介 -->
+<section class="ivory" id="works">
+  <div class="in stack">
+    <span class="ribbon">WORKS</span>
+    <h2 class="h2">あなたの応援したい想いを<br>カタチに。</h2>
+    <div class="gallery">
+      <img class="wide" src="img/works-1.jpg" alt="バスケットボールと背番号11のユニフォーム、win、勝、メガホンなど、いろいろなフェルトのお守り">
+      <img src="img/item-can.jpg" alt="ダウンロード型紙「Canノート風お守り」" loading="lazy">
+      <img src="img/item-glove.jpg" alt="ダウンロード型紙「野球のグローブ＆ミニボール（2種類）」" loading="lazy">
+      <img src="img/item-cap.jpg" alt="ダウンロード型紙「野球の帽子＆ミニボール」" loading="lazy">
+      <img src="img/item-jelly.jpg" alt="ダウンロード型紙「ゼリー飲料風お守り」" loading="lazy">
+    </div>
+    <div class="bow" aria-hidden="true"><svg><use href="#bow"/></svg></div>
+    <h3 class="h2" style="font-size:19px">はじめてでも、作りやすく</h3>
+    <ul class="easy">
+      <li>工程ごとに写真がある作り方つき</li>
+      <li>名前・背番号・頭文字を入れられる</li>
+      <li>スマホに保存して、コンビニで印刷できる</li>
+    </ul>
+    <div class="reviews">
+      <div class="review"><p>無事完成しました。喜んでくれてよかったです！ありがとうございました！</p><span class="who">ノート風ケースのお守り　をご購入の方</span></div>
+      <div class="review"><p>早く欲しかったので本当に助かりました。早速娘と作ります。</p><span class="who">野球の帽子＆ボール　をご購入の方</span></div>
+      <p class="muted" style="font-size:12px;text-align:right">minneでいただいたレビューより</p>
+    </div>
+  </div>
+</section>
+
+<svg class="seam iv" aria-hidden="true"><use href="#seam"/></svg>
+
+<!-- お買い物の流れ -->
+<section id="howto">
+  <div class="in stack">
+    <span class="ribbon">HOW TO</span>
+    <h2 class="h2">お買い物の流れ</h2>
+    <ol class="steps">
+      <li class="step"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h4l3 13h13l3-9H10"/><circle cx="13" cy="25" r="2"/><circle cx="23" cy="25" r="2"/></svg></span><div><span class="no">STEP 01</span><b>ショップで型紙を選ぶ</b><span>画面下のボタンから、新しいショップが開きます</span></div></li>
+      <li class="step"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h24v4a3 3 0 0 0 0 6v4H4v-4a3 3 0 0 0 0-6Z"/><path d="M13 10v14" stroke-dasharray="2 2"/></svg></span><div><span class="no">STEP 02</span><b>クーポンコードを入れて購入</b><span>「omamori100」で100円引き。会員登録なしでも買えます</span></div></li>
+      <li class="step"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="3"/><path d="M16 9v10M12 15l4 4 4-4"/></svg></span><div><span class="no">STEP 03</span><b>ダウンロードして印刷</b><span>スマホに保存して、コンビニでA4・等倍（100%）で印刷します</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<svg class="seam iv" aria-hidden="true"><use href="#seam"/></svg>
+
+<!-- よくある質問 -->
+<section class="ivory" id="faq">
+  <div class="in stack">
+    <span class="ribbon">Q&amp;A</span>
+    <h2 class="h2">よくある質問</h2>
+    <div class="faq">
+      <details><summary><span>会員登録は必要ですか？</span></summary><p>いいえ、会員登録をしなくてもご購入いただけます。</p></details>
+      <details><summary><span>プリンターがなくても大丈夫ですか？</span></summary><p>大丈夫です。スマホに保存したPDFを、ローソン・ファミリーマート（PrintSmash）やセブン-イレブン（かんたんnetprint）で印刷できます。用紙はA4、倍率は等倍（100%）で印刷してください。</p></details>
+      <details><summary><span>ダウンロード型紙の使い方が分からない場合は？</span></summary><p>新ショップの「よくある質問」に、受け取り方と印刷方法をまとめています。それでも分からないときは、InstagramのDMでお気軽にお問い合わせください。</p></details>
+      <details><summary><span>新しいショップはいつオープンしますか？</span></summary><p>2026年12月26日（土）20時から、ダウンロード型紙20点の先行販売を始めます。2027年1月3日（日）からは、紙の型紙やキットも含めた全商品が新しいショップに移ります。郵送の商品は1月4日（月）から順番に発送します。</p></details>
+      <details><summary><span>クーポンはどうやって使いますか？</span></summary><p>ご購入画面のクーポンの欄に「omamori100」と入力すると、100円引きになります。お一人さま1回まで、12月26日（土）20時から2027年3月31日までお使いいただけます。「かたこと」の新しいショップ（katakoto.stores.jp）でのみお使いいただけます。</p></details>
+    </div>
+  </div>
+</section>
+
+<svg class="seam iv" aria-hidden="true"><use href="#seam"/></svg>
+
+<!-- メッセージ -->
+<section>
+  <div class="in stack">
+    <span class="ribbon">MESSAGE</span>
+    <h2 class="h2">これからも、<br>想いをカタチにする<br>お手伝いを。</h2>
+    <img class="profile" src="img/profile.jpg" alt="かたことのアイコン">
+    <p class="text">大切な人を応援したい。<br>その想いを、手づくりのお守りに。</p>
+    <p class="text">これからも皆さまが<br>ものづくりを楽しめるように、<br>お手伝いをしていきたいと思います。</p>
+    <p class="text">新しいショップでも<br>どうぞよろしくお願いいたします。</p>
+    <p class="sign"><span class="catch">想いをカタチに</span><span class="name">フェルトのお守り型紙作家　かたこと</span></p>
+  </div>
+</section>
+
+<footer class="in foot">
+  <p>かたこと｜フェルトのお守り型紙作家</p>
+  <p>新ショップ：<a href="https://katakoto.stores.jp" target="_blank" rel="noopener">katakoto.stores.jp</a></p>
+</footer>
+
+<div class="dock">
+  <a class="btn" href="https://katakoto.stores.jp" target="_blank" rel="noopener"><span class="lineico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h3l2.5 10h10l2.5-7H7.5"/><circle cx="10" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg></span><span class="label">ショップで型紙を見る</span><span class="arr" aria-hidden="true">›</span></a>
+  <p class="note">クーポンコード「omamori100」で100円引き（12/26〜3/31）</p>
+</div>
+
+<script>
+const mb=document.getElementById("menu-btn"),menu=document.getElementById("menu");
+mb.addEventListener("click",()=>{const open=menu.hidden;menu.hidden=!open;mb.setAttribute("aria-expanded",String(open));});
+menu.addEventListener("click",e=>{if(e.target.closest("a")){menu.hidden=true;mb.setAttribute("aria-expanded","false");}});
+// ★無料の背番号チャーム型紙（0円商品）のURLができたら、ここに入れる
+const FREE_URL = "https://katakoto.stores.jp/items/6b2f5471d6e76b5fe994cba6";
+if(FREE_URL){document.querySelectorAll(".js-free").forEach(a=>a.href=FREE_URL);}
+const cb=document.getElementById("copy-btn");
+cb.addEventListener("click",()=>{
+  const code=document.getElementById("code").textContent.trim();
+  const done=()=>{cb.textContent="コピーしました";setTimeout(()=>cb.textContent="コードをコピー",2000);};
+  const fallback=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById("code"));const s=getSelection();s.removeAllRanges();s.addRange(r);cb.textContent="選択しました。コピーしてください";};
+  try{navigator.clipboard.writeText(code).then(done,fallback);}catch(e){fallback();}
+});
+{
+  const tr=document.getElementById("track"),dots=document.getElementById("dots"),sl=[...tr.children];
+  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let i=0,timer=null;
+  const mark=()=>[...dots.children].forEach((b,n)=>b.setAttribute("aria-current",n===i?"true":"false"));
+  const go=n=>{i=(n+sl.length)%sl.length;tr.scrollTo({left:i*tr.clientWidth,behavior:reduce?"auto":"smooth"});mark();};
+  const restart=()=>{clearInterval(timer);if(!reduce)timer=setInterval(()=>go(i+1),3500);};
+  sl.forEach((_,n)=>{const b=document.createElement("button");b.type="button";b.setAttribute("aria-label",(n+1)+"枚目の写真");b.addEventListener("click",()=>{go(n);restart();});dots.appendChild(b);});
+  tr.addEventListener("scroll",()=>{const n=Math.round(tr.scrollLeft/tr.clientWidth);if(n!==i){i=n;mark();}},{passive:true});
+  tr.addEventListener("touchstart",()=>clearInterval(timer),{passive:true});
+  tr.addEventListener("touchend",restart,{passive:true});
+  tr.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();go(i+1);restart();}if(e.key==="ArrowLeft"){e.preventDefault();go(i-1);restart();}});
+  document.addEventListener("visibilitychange",()=>{if(document.hidden)clearInterval(timer);else restart();});
+  mark();restart();
+}
+</script>
+
+</body></html>
